@@ -1,0 +1,1 @@
+import{r as t}from"./index-Cqa9Ooqu.js";function w(){const[n,o]=t.useState(Date.now);return t.useEffect(()=>{const e=()=>o(Date.now()),r=window.setInterval(e,3e4);return window.addEventListener("focus",e),()=>{window.clearInterval(r),window.removeEventListener("focus",e)}},[]),n}export{w as u};
