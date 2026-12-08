@@ -1,0 +1,1 @@
+import{D as e}from"./index-QvxB2Ik2.js";const a=["areas","tasks","dailyPlans","reviews","focusSessions","energyLogs"];async function n(s){const t=await Promise.all(a.map(async r=>[r,await s.table(r).toArray()]));return Object.fromEntries(t)}function i(s){return e(()=>s.transaction("r",[...a],()=>n(s)))}export{i as o,n as r};
