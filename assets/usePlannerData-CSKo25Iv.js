@@ -1,0 +1,1 @@
+import{r as e,h as c}from"./index-N9O-5keX.js";import{c as f}from"./planner-CPg-up5J.js";function m(r){const[t,s]=e.useState(),[a,n]=e.useState("");return e.useEffect(()=>{const o=r.observe().subscribe({next:s,error:u=>n(c(u))});return()=>o.unsubscribe()},[r]),{data:t,error:a}}function p(r){return e.useMemo(()=>f(r),[r])}export{m as a,p as u};
